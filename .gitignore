@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build output (this plugin has no build step; kept out in case one is added)
+dist/
+*.tsbuildinfo
+
+# Packed artifacts
+*.tgz
+*.tar.gz
+
+# Logs and local environment
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.env
+.env.*
+
+# Coverage and test output
+coverage/
+test-results/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local workspace / agent scratch
+AGENTS.md
+harness-temp/

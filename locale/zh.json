@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "上下文提醒",
+    "description": "在输入框上方显示一条简洁的上下文占用提示条，达到阈值才出现，并可一键压缩。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

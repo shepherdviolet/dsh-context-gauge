@@ -1,0 +1,51 @@
+{
+  "name": "dsh-context-gauge",
+  "version": "0.1.2",
+  "description": "A slim context-usage warning bar above the DSH composer, with configurable thresholds, one-click compaction, and an optional centered reopen reminder.",
+  "type": "module",
+  "license": "MIT",
+  "author": "dsh-context-gauge contributors",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "context",
+    "compaction",
+    "composer"
+  ],
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "test",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "NOTES.zh.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

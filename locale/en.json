@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Context reminder",
+    "description": "A slim context-usage bar above the composer that appears at your warning thresholds and offers one-click compaction.",
+    "detail": "docs/DETAIL.md"
+  }
+}
